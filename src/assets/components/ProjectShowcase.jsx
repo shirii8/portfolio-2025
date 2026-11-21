@@ -32,6 +32,15 @@ export const projects = [
     demo: "https://vdo-agent.streamlit.app/"
   },
   {
+    name: "Yatharth Labs",
+    subtitle: "Lab report automation for a diagnostic centre",
+    tag: "Automation",
+    image: "/images/yatharth.png",
+    description: "Built for a lab testing centre to automate how reports reach patients, cutting reports sent to the wrong number and printing costs. Reports are bundled by household and sorted by phone number, then shared as live report links with a session and a way to schedule a call with the front desk. Locked templates for each test keep results consistent, a carefully constrained AI summary explains them in plain words, and role-based access separates the lab admin from the front desk.",
+    tech: ["Next.js", "Role-Based Access", "AI Summaries", "Vercel"],
+    demo: "https://yatharth-labs-beryl.vercel.app/"
+  },
+  {
     name: "Tessch",
     subtitle: "India's first modular sneaker brand",
     tag: "E-Commerce",
@@ -39,6 +48,24 @@ export const projects = [
     description: "A live e-commerce website that I designed and built, handling the entire database and backend security for Tessch, India's first modular sneaker brand.",
     tech: ["Next.js", "TypeScript", "SQL", "Supabase", "Tailwind"],
     demo: "https://www.tessch.in/"
+  },
+  {
+    name: "Code Relay 5.0",
+    subtitle: "Official site for WebnD's flagship hackathon",
+    tag: "Event Website",
+    image: "/images/cr.png",
+    description: "The official website for Code Relay 5.0, the flagship national hackathon of WebnD (Web and Design Society), a tech society under the Student Technology Council, IIT Bhubaneswar Gymkhana. It presents the Web2 and Web3 tracks, prizes and the on-campus final with smooth scrolling and scroll-driven motion.",
+    tech: ["Next.js", "Tailwind", "GSAP", "Lenis", "Three.js"],
+    demo: "https://code-relay-5.0.webnd-iitbbs.in/"
+  },
+  {
+    name: "Clueless",
+    subtitle: "Personal study buddy",
+    tag: "EdTech",
+    image: "/images/clueless.png",
+    description: "A study buddy for students that builds their preparation around their own goals and academic aspirations, so every session moves them toward where they want to go.",
+    tech: ["Next.js", "Tailwind", "Vercel"],
+    demo: "https://clueless-web-rho.vercel.app/"
   },
   {
     name: "Kruti Coffee",
