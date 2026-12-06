@@ -11,6 +11,7 @@ import Anime from './assets/components/Anime';
 import Navbar from './assets/components/Navbar';
 import Manifesto from './assets/components/Manifesto';
 import AgenticAI from './assets/components/AgenticAI';
+import BrandGrowth from './assets/components/BrandGrowth';
 import SmoothScroll from './assets/motion/SmoothScroll';
 
 const App = () => {
@@ -30,6 +31,7 @@ const App = () => {
       <AgenticAI/>
       <Techstack/>
       <Projects/>
+      <BrandGrowth/>
       {/* <About/> */}
       <Contact/>
     </div>

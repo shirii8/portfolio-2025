@@ -1,6 +1,6 @@
 import React, { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
-import MEImage from "../images/MY.jpeg";
+import MEImage from "../images/profile.jpg";
 import TextReveal from "../motion/TextReveal";
 import TypeLabel from "../motion/TypeLabel";
 import AnimatedNumber from "../motion/AnimatedNumber";

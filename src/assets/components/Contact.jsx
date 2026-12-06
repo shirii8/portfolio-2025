@@ -14,7 +14,7 @@ export default function Contact() {
       {/* Closing call to action */}
       <div className="max-w-7xl mx-auto px-6 pt-20 sm:pt-28 pb-16 sm:pb-24 border-b border-gray-800">
         <div className="flex items-center justify-between font-extrabold tracking-widest text-xs sm:text-sm text-gray-500 border-b border-gray-800 pb-3">
-          <TypeLabel text="[06] CONTACT" className="text-white" />
+          <TypeLabel text="[07] CONTACT" className="text-white" />
           <span>BHUBANESWAR, IN</span>
         </div>
         <h2 className="mt-10 text-5xl sm:text-7xl lg:text-8xl font-extrabold text-white leading-[1.05]">

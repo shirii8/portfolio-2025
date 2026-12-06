@@ -89,7 +89,7 @@ export const projects = [
     name: "Tesla Car Build Assistant",
     tag: "Frontend",
     image: "/images/TeslaCarBuildAssistant.jpg",
-    description: "A portfolio with animated routes, smooth GSAP scenes, and utility-first Tailwind CSS design.",
+    description: "An interactive build assistant for configuring a Tesla, walking the buyer through choices step by step in a clean, product-first interface.",
     tech: ["HTML", "JS", "CSS"],
     demo: "https://tesla-build-assistant-btsi5tbgv-shriyas-projects-239e0065.vercel.app"
   },
@@ -97,7 +97,7 @@ export const projects = [
     name: "Liquid Glass Experience",
     tag: "Frontend",
     image: "/images/LiquidGlassExperience.jpg",
-    description: "A portfolio with animated routes, smooth GSAP scenes, and utility-first Tailwind CSS design.",
+    description: "A frontend hackathon build exploring Apple's Liquid Glass design language: reflective, translucent components, adaptive transparency and fluid, physics-like motion across a product showcase, feature carousel, performance dashboard and testimonials, with a dark mode.",
     tech: ["React", "Tailwind", "Vite", "GSAP", "Framer Motion"],
     demo: "https://frontend-hack-three.vercel.app/"
   },
@@ -113,7 +113,7 @@ export const projects = [
     name: "DesignBattle",
     tag: "UI/UX",
     image: "/images/DesignBattle.png",
-    description: "A portfolio with animated routes, smooth GSAP scenes, and utility-first Tailwind CSS design.",
+    description: "A design-battle entry that recreates the Discord interface pixel-close, from the server sidebar and direct messages to a playful custom shop collection, in plain HTML, CSS and JavaScript.",
     tech: ["HTML", "JS", "CSS"],
     demo: "https://design-battle-flax.vercel.app/"
   },

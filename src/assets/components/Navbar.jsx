@@ -8,6 +8,7 @@ const links = [
   { label: "About", href: "#About" },
   { label: "Techstack", href: "#Techstack" },
   { label: "Projects", href: "#Projects" },
+  { label: "Business", href: "#Brand" },
   { label: "Contact", href: "#Contact" },
 ];
 
